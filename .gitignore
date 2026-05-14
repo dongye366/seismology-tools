@@ -1,0 +1,81 @@
+# 虚拟环境
+venv/
+.env
+.env.local
+.env.production
+
+# 编译输出
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 构建目录
+build/
+dist/
+*.egg-info/
+.installed.cfg
+
+# 日志文件
+*.log
+*.log.*
+logs/
+
+# 缓存文件
+.cache/
+.DS_Store
+Thumbs.db
+
+# 数据文件
+*.hdf5
+*.sac
+*.mseed
+*.dat
+*.pha
+*.cc
+*.grid
+*.mod
+
+# 临时文件
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# 二进制文件
+*.bin
+*.exe
+*.dll
+*.so
+
+# Git 目录
+.git/
+
+# IDE 文件
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# 测试输出
+test_results/
+*.png
+*.pdf
+*.jpg
+*.svg
+
+# 环境配置
+*.yaml
+*.yml
+!config/*.yaml
+!config/*.yml
+
+# OpenClaw 配置
+.openclaw/workspace/
+.openclaw/extensions/
+
+# 虚拟环境目录
+**/venv/**
+**/.venv/**
