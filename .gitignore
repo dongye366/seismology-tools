@@ -26,6 +26,7 @@ logs/
 .cache/
 .DS_Store
 Thumbs.db
+.gmt/
 
 # 数据文件
 *.hdf5
@@ -36,18 +37,24 @@ Thumbs.db
 *.cc
 *.grid
 *.mod
+*.csv
+*.json
+*.xlsx
+*.txt
 
 # 临时文件
 *.tmp
 *.temp
 *.swp
 *.swo
+*.bak
 
 # 二进制文件
 *.bin
 *.exe
 *.dll
 *.so
+*.o
 
 # Git 目录
 .git/
@@ -65,6 +72,7 @@ test_results/
 *.pdf
 *.jpg
 *.svg
+*.ps
 
 # 环境配置
 *.yaml
@@ -75,7 +83,24 @@ test_results/
 # OpenClaw 配置
 .openclaw/workspace/
 .openclaw/extensions/
+.openclaw/agents/
+.openclaw/logs/
+.openclaw/memory/
 
 # 虚拟环境目录
 **/venv/**
 **/.venv/**
+
+# 压缩文件
+*.tar.gz
+*.zip
+*.rar
+
+# 文档
+*.pdf
+*.md.bak
+
+# 状态文件
+*.reset.*
+*.sync.json
+*.context-tokens.json
